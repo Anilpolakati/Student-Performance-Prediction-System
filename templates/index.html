@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+Student Performance Prediction
+</title>
+
+
+<link rel="stylesheet"
+href="/static/css/style.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="box">
+
+
+<h1>
+Student Performance Prediction System
+</h1>
+
+
+<form action="/predict" method="post">
+
+
+<input 
+type="number"
+name="attendance"
+placeholder="Attendance Percentage"
+required>
+
+
+<input
+type="number"
+name="hours"
+placeholder="Study Hours"
+required>
+
+
+<input
+type="number"
+name="marks"
+placeholder="Previous Marks"
+required>
+
+
+<input
+type="number"
+name="assignment"
+placeholder="Assignment Score"
+required>
+
+
+<button type="submit">
+Predict
+</button>
+
+
+</form>
+
+
+</div>
+
+
+</body>
+
+</html>
